@@ -1,0 +1,196 @@
+/* =========================================
+   THEME : HELLO KITTY X RICK ROLL
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;700&display=swap');
+
+:root {
+    --pink-light: #ffdbed;
+    --pink-main: #ff85c1;
+    --pink-dark: #f06292;
+    --white: #ffffff;
+    --black: #333333;
+    --rick-orange: #d97706;
+}
+
+body {
+    background-color: var(--pink-light);
+    background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); /* Texture légère */
+    color: var(--black);
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- EN-TÊTE (Header) --- */
+header {
+    background-color: var(--pink-main);
+    border-bottom: 8px solid var(--white);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-family: 'Fredoka One', cursive;
+    color: var(--white);
+    font-size: 3rem;
+    text-shadow: 3px 3px var(--pink-dark);
+    margin-bottom: 5px;
+}
+
+header p {
+    color: var(--white);
+    font-weight: bold;
+}
+
+/* --- NAVIGATION --- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    background: var(--white);
+    color: var(--pink-dark);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 2px solid var(--pink-dark);
+}
+
+/* RICK ROLL SURPRISE : HOVER */
+nav a:hover, button:hover {
+    background-image: url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnJueXp6eHByZ3R3ejR0eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/Vuw9m5WBxpR4c/giphy.gif');
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+    transform: scale(1.1) rotate(2deg);
+}
+
+/* --- CONTENU PRINCIPAL --- */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    border: 5px solid var(--pink-main);
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-bottom: 2px dashed var(--pink-main);
+}
+
+h2, h3 {
+    color: var(--pink-dark);
+    font-family: 'Fredoka One', cursive;
+}
+
+/* Images style Hello Kitty */
+img {
+    border: 10px solid var(--white);
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255, 133, 193, 0.4);
+}
+
+/* Bouton spécial */
+button {
+    background-color: var(--pink-dark);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-family: 'Fredoka One', cursive;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+/* --- TABLEAU eSport --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th {
+    background-color: var(--pink-main);
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid var(--pink-light);
+}
+
+/* --- ASIDE (Sidebar) --- */
+aside {
+    background: var(--pink-dark);
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+aside h2 { color: white; }
+
+/* --- FOOTER --- */
+footer {
+    background: var(--pink-main);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* --- FORMULAIRE --- */
+input, select, textarea {
+    border: 2px solid var(--pink-main);
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* LE RICK ROLL ULTIME : Animation sur le titre au clic (simulé) */
+#accueil h2::after {
+    content: " 🎀";
+}
+
+/* Remplacement visuel pour l'ambiance */
+#accueil article {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Une petite touche de Rick Astley cachée en fond de page */
+body::after {
+    content: "";
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 100px;
+    height: 100px;
+    background-image: url('https://media.giphy.com/media/Ju7l5y9osyymQ/giphy.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+    pointer-events: none;
+}
